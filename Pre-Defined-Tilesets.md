@@ -31,3 +31,9 @@ RETRO_10x10
 from: http://smf.cataclysmdda.com/index.php?topic=3901.msg56633#msg56633
 
 ***
+
+BASIC_8x8
+COMICSANS_16x16
+DOODLE_6x6
+DOODLE_16x16  
+from: http://www.bay12forums.com/smf/index.php?topic=114070.msg3487880#msg3487880
