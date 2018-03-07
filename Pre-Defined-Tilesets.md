@@ -9,4 +9,4 @@ CODEPAGE473_12x12
 CODEPAGE473_16x16
 
 SIMPLEMOOD_16x16  
-http://www.bay12forums.com/smf/index.php?PHPSESSID=88f6364f83c0d9c5464b6fdbd94607fb&topic=144897.msg6455086#msg6455086
+http://www.bay12forums.com/smf/index.php?topic=144897.msg6937344#msg6937344
