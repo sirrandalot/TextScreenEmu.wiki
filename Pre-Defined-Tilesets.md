@@ -39,6 +39,4 @@ COMICSANS_16x16
 DOODLE_6x6
 
 DOODLE_16x16  
-from: http://www.bay12forums.com/smf/index.php?topic=114070.msg3487880#msg3487880  
-  
-![Test](https://i.imgur.com/N3wMPkF.mp4)
+from: http://www.bay12forums.com/smf/index.php?topic=114070.msg3487880#msg3487880
