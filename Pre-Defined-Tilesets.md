@@ -1,3 +1,4 @@
+***
 CODEPAGE473_9x16
 
 CODEPAGE473_8x8
@@ -8,5 +9,25 @@ CODEPAGE473_12x12
 
 CODEPAGE473_16x16
 
+***
+
 SIMPLEMOOD_16x16  
-http://www.bay12forums.com/smf/index.php?topic=144897.msg6937344#msg6937344
+from: http://www.bay12forums.com/smf/index.php?topic=144897.msg6937344#msg6937344
+
+***
+
+MEDIEVAL_8x16
+
+BROADWAY_8x16
+
+ANTIQUE_8x16
+
+COURIER_8x16  
+from: http://agtp.romhack.net/fonts/?C=M;O=A
+
+***
+
+RETRO_10x10  
+from: http://smf.cataclysmdda.com/index.php?topic=3901.msg56633#msg56633
+
+***
