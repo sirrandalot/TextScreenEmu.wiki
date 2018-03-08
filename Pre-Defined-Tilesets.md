@@ -1,4 +1,4 @@
-Below is a list and preview of all pre-defined Tilesets that are included in TextScreenEmu.  
+Below is a list and preview of all pre-defined Tilesets that are included in TextScreenEmu. They can be found in the `TilesetPredef` enum.  
 - [Why code page 437](https://en.wikipedia.org/wiki/Code_page_437)
 
 ***
