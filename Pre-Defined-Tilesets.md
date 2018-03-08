@@ -1,4 +1,5 @@
-Below is a list and preview of all pre-defined Tilesets that are included in TextScreenEmu.
+Below is a list and preview of all pre-defined Tilesets that are included in TextScreenEmu.  
+- [Why code page 473](https://en.wikipedia.org/wiki/Code_page_437)
 
 ***
 ## CODEPAGE473_9x16
