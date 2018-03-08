@@ -1,4 +1,4 @@
-Below is a list and preview of all pre-defined colour palettes included in TextScreenEmu.  
+Below is a list and preview of all pre-defined colour palettes included in TextScreenEmu. They can be found in the `PalettePredef` enum.  
 For more information on colour palettes, check out these links:  
 - https://en.wikipedia.org/wiki/List_of_8-bit_computer_hardware_palettes  
 - https://en.wikipedia.org/wiki/List_of_video_game_console_palettes  
