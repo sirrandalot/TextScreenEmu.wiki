@@ -16,19 +16,26 @@
 
 ***
 
-SIMPLEMOOD_16x16  
-from: http://www.bay12forums.com/smf/index.php?topic=144897.msg6937344#msg6937344
+## SIMPLEMOOD_16x16
+![SIMPLEMOOD_16x16](https://i.imgur.com/F4AXaO9.png)
+
+Simple Mood from: http://www.bay12forums.com/smf/index.php?topic=144897.msg6937344#msg6937344
 
 ***
 
-MEDIEVAL_8x16
+## MEDIEVAL_8x16
+![MEDIEVAL_8x16](https://i.imgur.com/ao86uZm.png)
 
-BROADWAY_8x16
+## BROADWAY_8x16
+![BROADWAY_8x16](https://i.imgur.com/GIr8zPJ.png)
 
-ANTIQUE_8x16
+## ANTIQUE_8x16
+![ANTIQUE_8x16](https://i.imgur.com/XfR6NN7.png)
 
-COURIER_8x16  
-from: http://agtp.romhack.net/fonts/?C=M;O=A
+## COURIER_8x16  
+![COURIER_8x16](https://i.imgur.com/BzfMglP.png)
+
+Medieval, Broadway, Antique and Courier from: http://agtp.romhack.net/fonts/?C=M;O=A
 
 ***
 
