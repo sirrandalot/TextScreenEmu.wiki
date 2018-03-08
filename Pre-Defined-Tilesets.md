@@ -39,23 +39,23 @@ Medieval, Broadway, Antique and Courier from: http://agtp.romhack.net/fonts/?C=M
 
 ***
 
-RETRO_10x10
+## RETRO_10x10
 ![RETRO_10x10](https://i.imgur.com/q9RcQ2f.png)
 
 Retro from: http://smf.cataclysmdda.com/index.php?topic=3901.msg56633#msg56633
 
 ***
 
-BASIC_8x8
+## BASIC_8x8
 ![BASIC_8x8](https://i.imgur.com/QOV5sBh.png)
 
-COMICSANS_16x16
+## COMICSANS_16x16
 ![COMICSANS_16x16](https://i.imgur.com/JfSUHOA.png)
 
-DOODLE_6x6
+## DOODLE_6x6
 ![DOODLE_6x6](https://i.imgur.com/4niG6nU.png)
 
-DOODLE_16x16
+## DOODLE_16x16
 ![DOODLE_16x16](https://i.imgur.com/VTbYlRv.png)
 
 Basic, Comic Sans and Doodles from: http://www.bay12forums.com/smf/index.php?topic=114070.msg3487880#msg3487880
