@@ -147,4 +147,12 @@ public class TSEMUTest {
 		s.repaint();
 	}
 }
-```
+```  
+Here's what that gives:  
+![Example1](https://i.imgur.com/Bpuv6qZ.png)  
+  
+What if we switch `TilesetPredef.CODEPAGE473_12x12` to `TilesetPredef.BASIC_8x8`?
+![Example2](https://i.imgur.com/IT44OH7.png)  
+  
+Here's what happens if we switch `PalettePredef.C64_16` to `PalettePredef.GREY_16` without caring how we're indexing our colours!
+![Example3](https://i.imgur.com/Fbbx4NS.png)
