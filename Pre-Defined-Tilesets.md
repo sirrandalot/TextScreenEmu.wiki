@@ -1,13 +1,18 @@
 ***
-CODEPAGE473_9x16
+## CODEPAGE473_9x16
+![CODEPAGE437_9x16](https://i.imgur.com/8FEDLJo.png)
 
-CODEPAGE473_8x8
+## CODEPAGE473_8x8
+![CODEPAGE437_8x8](https://i.imgur.com/bflrTHQ.png)
 
-CODEPAGE473_10x10
+## CODEPAGE473_10x10
+![CODEPAGE437_10x10](https://i.imgur.com/s83FMdC.png)
 
-CODEPAGE473_12x12
+## CODEPAGE473_12x12
+![CODEPAGE437_12x12](https://i.imgur.com/QMWOeli.png)
 
-CODEPAGE473_16x16
+## CODEPAGE473_16x16
+![CODEPAGE437_16x16](https://i.imgur.com/FelEgZw.png)
 
 ***
 
