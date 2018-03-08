@@ -28,15 +28,28 @@ Screen is a class which extends JPanel and overrides its PaintComponent method i
 
 ## Methods:
 #### `void clearScreen()`
+- Colours the entire screen with the background colour.
 
 #### `boolean setForegroundColour(int index)`
+- Sets the foreground colour.
+- Returns true if the colour was set successfully, false otherwise
 
 #### `boolean setBackgroundColour(int index)`
+- Sets the background colour.
+- Returns true if the colour was set successfully, false otherwise
 
 #### `boolean[2] setColour(int indexBackground, int indexForeground)`
+- Sets the foreground and background colour.
+- Returns true if the colour was set successfully, false otherwise (for both colours)
 
 #### `boolean drawTile(int x, int y, int tile)`
+- Draws a tile at a position.
+- Returns true if the tile was drawn, false if it was out of bounds.
 
 #### `void drawTileset(boolean flat)`
-
+- Draws the current Tileset.
+- If flat is true, it wraps at the screen width, otherwise it wraps at 16.
+  
 #### `void drawPalette(boolean flat)`
+- Draws the current Palette.
+- If flat is true, it wraps at the screen width, otherwise it wraps at 16.
