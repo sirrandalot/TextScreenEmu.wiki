@@ -1,6 +1,6 @@
 Using this package is simple! Just add [the jar](https://github.com/sirrandalot/TextScreenEmu/tree/master/jars) to your java project build path and then have at it!  
   
-The `Screen` class extends JPanel, so you can just add it to another swing component. Here's a little example file as well as the result it gives:  
+The `Screen` class extends `JPanel`, so you can just add it to another swing component. Here's a little example file as well as the result it gives:  
   
 ```java
 import javax.swing.JFrame;
