@@ -50,6 +50,10 @@ Screen is a class which extends JPanel and overrides its PaintComponent method i
 - Draws a (seeded) random tile at a position.
 - Returns true if the tile was drawn, false if it was out of bounds.
 
+#### `void drawString(int x, int y, String s, boolean wrapX, boolean wrapOnSpace)`
+- Draws a string starting at a given position. The string will be "correct" as long as the Tileset being used holds standard ASCII values.
+- `wrapX` wraps the string horizontally and `wrapOnSpace` will attempt to wrap the string on spaces (' ')
+
 #### `void drawTileset(boolean flat)`
 - Draws the current Tileset.
 - If flat is true, it wraps at the screen width, otherwise it wraps at 16.
