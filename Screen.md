@@ -43,7 +43,7 @@ Screen is a class which extends JPanel and overrides its PaintComponent method i
 - Returns true if the colour was set successfully, false otherwise (for both colours)
 
 #### `boolean drawTile(int x, int y, int tile)`
-- Draws a tile at a position.
+- Draws a tile at a position. A `char` can be provided in the place of an tile `int` without any problem and which a standard ASCII tileset loaded `drawTile(x, y, 'f')` for example will draw an actual "f" on the screen.
 - Returns true if the tile was drawn, false if it was out of bounds.
 
 #### `boolean drawRandomTile(int x, int y, long seed)`
