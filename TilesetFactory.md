@@ -17,4 +17,4 @@ TilesetFactory contains static methods for creating Tilesets.
 
 #### `static Tileset getTilesetFromImage(BufferedImage img, int tileWidth, int tileHeight, int numX, int numY)`
 - Returns a Tileset based on a BufferedImage and given the tile size as well as how many horizontal and vertical columns/rows there are in the image.
-- Currently, the red value of the image pixel is used to determine whether a value is 0 or 1, and a constant threshond is used.
+- Currently, the red value of the image pixel is used to determine whether a value is 0 or 1, and a constant threshold is used.
