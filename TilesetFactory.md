@@ -15,6 +15,6 @@ TilesetFactory contains static methods for creating Tilesets.
 #### `static Tileset createTileset(TilesetPredef t)`
 - Returns a pre-defined Tileset based on a TilesetPredef enum value.
 
-#### `static Tileset getTilesetFromImage(BufferedImage img, int tileWidth, int tileHeight, int numX, int numY)`
+#### `static Tileset getTilesetFromImage(BufferedImage img, int tileWidth, int tileHeight, int numX, int numY, int thresh)`
 - Returns a Tileset based on a BufferedImage and given the tile size as well as how many horizontal and vertical columns/rows there are in the image.
-- Currently, the red value of the image pixel is used to determine whether a value is 0 or 1, and a constant threshold is used.
+- Currently, the red value of the image pixel is used to determine whether a value is 0 or 1, and `thresh` is used as the threshold: if red value > thresh, a pixel will be foreground.
