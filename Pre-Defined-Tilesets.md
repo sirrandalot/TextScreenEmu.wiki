@@ -15,7 +15,7 @@ Below is a list and preview of all pre-defined Tilesets that are included in Tex
 ![CODEPAGE437_12x12](https://i.imgur.com/QMWOeli.png)
 
 ## CODEPAGE437_16x16
-![CODEPAGE437_16x16](https://i.imgur.com/wFXQF7y.png)
+![CODEPAGE437_16x16](https://i.imgur.com/bI5aIwa.png)
 
 ***
 
