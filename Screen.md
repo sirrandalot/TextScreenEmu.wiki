@@ -31,7 +31,7 @@ Screen is a class which extends JPanel and overrides its PaintComponent method i
 ## Methods:
 #### `boolean clearScreen()`
 - Colours the entire screen with the background colour.
-- If the background colour is TRANSPARENT then this will return false and the screen will not be cleared.
+- If the background colour is `TRANSPARENT` then this will return false and the screen will not be cleared.
 
 #### `boolean setForegroundColour(int index)`
 - Sets the foreground colour.
