@@ -18,6 +18,8 @@ Screen is a class which extends JPanel and overrides its PaintComponent method i
 #### `Palette palette`
 - The palette to use.
 
+#### `final static int TRANSPARENT`
+- When the background is set to this value, a tile will be drawn using the background colour that was most recently drawn at that position.
 ***
 
 ## Constructor:
