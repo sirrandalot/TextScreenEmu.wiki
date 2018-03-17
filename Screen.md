@@ -18,8 +18,6 @@ Screen is a class which extends JPanel and overrides its PaintComponent method i
 #### `Palette palette`
 - The palette to use.
 
-#### `final static int TRANSPARENT`
-- When the background is set to this value, a tile will be drawn using the background colour that was most recently drawn at that position.
 ***
 
 ## Constructor:
@@ -29,9 +27,8 @@ Screen is a class which extends JPanel and overrides its PaintComponent method i
 ***
 
 ## Methods:
-#### `boolean clearScreen()`
+#### `void clearScreen()`
 - Colours the entire screen with the background colour.
-- If the background colour is `TRANSPARENT` then this will return false and the screen will not be cleared.
 
 #### `boolean setForegroundColour(int index)`
 - Sets the foreground colour.
