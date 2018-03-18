@@ -32,10 +32,12 @@ Screen is a class which extends JPanel and overrides its PaintComponent method i
 
 #### `boolean setForegroundColour(int index)`
 - Sets the foreground colour.
+- An index value of -1 is equivalent to calling `useSameForeground(true)`
 - Returns true if the colour was set successfully, false otherwise
 
 #### `boolean setBackgroundColour(int index)`
 - Sets the background colour.
+- An index value of -1 is equivalent to calling `useSameBackground(true)`
 - Returns true if the colour was set successfully, false otherwise
 
 #### `void useSameBackground(boolean use)`
