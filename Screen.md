@@ -1,4 +1,6 @@
-Screen is a class which extends JPanel and overrides its PaintComponent method in order to draw a scaled BufferedImage. (The BufferedImages used are private, so you only have to worry about placing "Tiles").  
+Screen is a class which extends JPanel and overrides its PaintComponent method in order to draw a scaled BufferedImage. (The BufferedImages used are private, so you only have to worry about placing "Tiles").    
+  
+When setting the colours, the indices of what colour in the palette you want is used and although there's no real transparency (everything is strictly RGB), a transparent-like behaviour can be achieved by calling the `useSameBackground(boolean)` and `useSameForeground(boolean)` functions or giving an index value of -1 when setting the foreground or background colours. This will tell the screen whether or not to draw tiles using the foreground/background colours which were most recently used in a given position. The effect is independent between foreground and background and active as long as the current foreground or background colour index is not changed to anything other than -1.
 
 ***
 
