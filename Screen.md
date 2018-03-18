@@ -32,6 +32,7 @@ Screen is a class which extends JPanel and overrides its PaintComponent method i
 
 #### `boolean setForegroundColour(int index)`
 - Sets the foreground colour.
+- If the index is -1, the foreground colour of any tile drawn (until the foreground colour is set differently) will be the foreground colour that was last used at any given tile position.
 - Returns true if the colour was set successfully, false otherwise
 
 #### `boolean setBackgroundColour(int index)`
