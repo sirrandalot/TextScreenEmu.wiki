@@ -60,6 +60,10 @@ When setting the colours, the indices of what colour in the palette you want is 
 - Draws a (seeded) random tile at a position.
 - Returns true if the tile was drawn, false if it was out of bounds.
 
+#### `boolean drawGarbageTile(int x, int y, long seed)`
+- Draws a (seeded) garbage tile at a position by randomly mixing several tiles together.
+- Returns true if the tile was drawn, false if it was out of bounds.
+
 #### `void drawString(int x, int y, String s, boolean wrapX, boolean wrapOnSpace)`
 - Draws a string starting at a given position. The string will be "correct" as long as the Tileset being used holds standard ASCII values.
 - `wrapX` wraps the string horizontally and `wrapOnSpace` will attempt to wrap the string on spaces (' ')
