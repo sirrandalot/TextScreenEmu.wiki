@@ -72,6 +72,12 @@ When setting the colours, the indices of what colour in the palette you want is 
 - Draws a string starting at a given position. The string will be "correct" as long as the Tileset being used holds standard ASCII values.
 - `wrapX` wraps the string horizontally and `wrapOnSpace` will attempt to wrap the string on spaces (' ')
 
+#### `void drawTileImage(int x, int y, TileImage t)`
+- Draws a TileImage starting at the specified x and y positions on the screen.
+
+#### `void drawTileImage(int x, int y, TileImage t, boolean flipX, boolean flipY)`
+- Draws a TileImage (flipped either horizontally, vertically or both) starting at the specified x and y positions on the screen.
+
 #### `void drawTileset(boolean flat)`
 - Draws the current Tileset.
 - If flat is true, it wraps at the screen width, otherwise it wraps at 16.
