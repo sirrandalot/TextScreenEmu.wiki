@@ -14,5 +14,6 @@
 - [Tile](https://github.com/sirrandalot/TextScreenEmu/wiki/Tile)
 - [Tileset](https://github.com/sirrandalot/TextScreenEmu/wiki/Tileset)
 - [TilesetFactory](https://github.com/sirrandalot/TextScreenEmu/wiki/TilesetFactory)
+- [TileImage](https://github.com/sirrandalot/TextScreenEmu/wiki/TileImage)
 - [Palette](https://github.com/sirrandalot/TextScreenEmu/wiki/Palette)
 - [PaletteFactory](https://github.com/sirrandalot/TextScreenEmu/wiki/PaletteFactory)
